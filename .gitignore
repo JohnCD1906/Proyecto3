@@ -1,0 +1,39 @@
+# ESP-IDF
+build/
+sdkconfig.old
+dependencies.lock
+
+# VSCode
+.vscode/
+
+# CLion
+.idea/
+
+# Linux
+*.swp
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Binary files
+*.bin
+*.elf
+*.map
+
+# Temporary files
+tmp/
+temp/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Serial monitor output
+monitor.txt

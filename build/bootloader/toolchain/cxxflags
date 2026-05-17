@@ -1,7 +1,0 @@
-"-specs=/home/johncd/esp/esp-idf/Proyecto3/build/bootloader/specs/picolibc.specs"
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
--fno-rtti
