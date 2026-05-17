@@ -1,0 +1,2 @@
+source /home/johncd/esp/esp-idf/Proyecto3/build/gdbinit/symbols
+source /home/johncd/esp/esp-idf/Proyecto3/build/gdbinit/connect
